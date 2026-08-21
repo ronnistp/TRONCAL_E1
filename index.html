@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Diseño y visualización de información</title>
+
+        <style>
+            * {
+              margin: 0;
+              padding: 0;
+              box-sizing: border-box;
+            }
+
+            :root {
+              --rojo: #cc0000;
+              --gris-oscuro: #333;
+              --gris-medio: #666;
+              --gris-claro: #999;
+              --borde: #ddd;
+            }
+
+            body {
+              font-family: Helvetica, Arial, sans-serif;
+              color: var(--gris-oscuro);
+            }
+
+            .contenedor {
+              max-width: 800px;
+              margin: 0 auto;
+              padding: 0 1.5rem;
+            }
+
+            nav {
+              padding: 1.25rem 0;
+              font-size: calc(0.65rem + 0.1vw);
+              letter-spacing: 0.075rem;
+              text-transform: uppercase;
+              box-shadow: 0 0 3px var(--borde);
+            }
+
+            nav > div.contenedor {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              gap: 0.5rem;
+            }
+
+            .nombre-curso {
+              color: var(--gris-medio);
+            }
+
+            .nombre-evaluacion {
+              color: var(--gris-claro);
+            }
+
+            header {
+              text-align: center;
+              padding: 2rem 0;
+            }
+
+            h1 {
+              font-size: clamp(2rem, 5vw, 3rem);
+              line-height: 1.2;
+              color: var(--gris-oscuro);
+              margin-bottom: 1rem;
+            }
+
+            h2 {
+              font-size: clamp(1.2rem, 4vw, 2rem);
+              color: var(--rojo);
+              margin-bottom: 1rem; 
+              width: 100%;
+            }
+
+            h3 {
+              font-family: Arial, sans-serif;
+              font-size: 0.9rem;
+              color: var(--gris-medio);
+              margin-bottom: 1.5rem;
+            }
+
+            h3 a {
+              color: var(--gris-oscuro);
+            }
+
+            article {
+              padding-bottom: 3rem;
+            }
+
+            p {
+              font-size: 1rem;
+              line-height: 1.6;
+              margin-bottom: 1rem;
+            }
+
+            p > em, .subtitulo {
+              font-style: normal;
+              font-weight: 800;
+              display: block;
+              margin-top: 1.5rem;
+              margin-bottom: 0.5rem;
+            }
+
+            figure {
+              margin: 2rem 0;
+            }
+
+            figure img {
+              width: 100%;
+              height: auto;
+              display: block;
+              border: 1px solid var(--borde);
+            }
+
+            figcaption {
+              font-family: Arial, sans-serif;
+              font-size: 0.8rem;
+              color: var(--gris-claro);
+              text-align: center;
+              margin-top: 0.5rem;
+            }
+
+            /* Contenedor en cuadrícula para las dos imágenes finales */
+            .galeria-dos-columnas {
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 1.5rem;
+              margin: 2rem 0;
+            }
+
+            .galeria-dos-columnas figure {
+              margin: 0; /* Anulamos el margen individual para evitar desalineaciones */
+            }
+
+            /* Citas editoriales fluidas */
+            .quote-editorial {
+              max-width: 700px;
+              margin: 1.5rem auto;
+              padding: 1.25rem 1.5rem;
+              border-left: 6px solid var(--rojo);
+              font-family: Arial, sans-serif;
+              background-color: #f9f9f9;
+            }
+
+            .quote-editorial p {
+              font-size: 0.95rem;
+              line-height: 1.45;
+              margin: 0;
+            }
+
+            .quote-editorial cite {
+              display: block;
+              margin-top: 1rem;
+              font-size: 0.8rem;
+              font-style: normal;
+              color: var(--gris-medio);
+            }
+
+            footer {
+              box-shadow: 0 0 3px var(--borde);
+              padding: 1.25rem 0;
+              text-align: center;
+              font-family: Arial, sans-serif;
+              font-size: calc(0.65rem + 0.1vw);
+              letter-spacing: 0.075rem;
+              color: var(--rojo);
+            }
+
+            /* Reglas adaptativas para pantallas móviles */
+            @media (max-width: 600px) {
+              .contenedor {
+                padding: 0 1rem;
+              }
+
+              nav > div.contenedor {
+                flex-direction: column;
+                text-align: center;
+              }
+
+              .quote-editorial {
+                padding: 1rem;
+                border-left-width: 4px;
+              }
+
+              /* Cambia a una sola columna en móviles para que no se aprieten */
+              .galeria-dos-columnas {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+              }
+            }
+        </style>
+    </head>
+    <body>
+        <nav class="masthead">
+            <div class="contenido contenedor">
+                <span class="nombre-curso">Diseño y Visualización de Información</span>
+                <span class="nombre-evaluacion">Evaluación diagnóstica</span>
+            </div>
+        </nav>
+
+        <main class="contenedor">
+            <header>
+                <h1>Warming Stripes</h1>
+                <h2>Simplificación visual y cromática del cambio climático</h2>
+                <h3>Por <a href="https://github.com/ctalinaaz">Catalina Aceituno</a>, <a href="https://github.com/wiisa-04">Luisa Angulo</a>, <a href="https://github.com/evorakie">Sayen Padilla</a> y <a href="https://github.com/ronnistp">Veronica Soto</a></h3>
+            </header>
+
+            <article>
+                <p>También llamadas Climate Stripes o Rayas de Calor, son una visualización de datos. Representan la evolución de las temperaturas a lo largo del tiempo mediante una sucesión de franjas verticales de color: azules para años relativamente más fríos y rojas para años relativamente más cálidos.
+                </p>
+
+                <figure>
+                    <img src="foto_01.webp" alt="Gráfico rectangular abstracto compuesto por franjas verticales de distintos anchos que forman un gradiente de color: comienza en tonos azul claro y azul intenso a la izquierda, pasa progresivamente por tonos blancos, crema y rosados en el centro, y termina en tonos naranja, rojo y rojo oscuro a la derecha." />
+                    <figcaption><b>Fig. 1.</b> Ed Hawkins / Universidad de Reading, Warming Stripes, 2018, Organización Meteorológica Mundial.</figcaption>
+                </figure>
+
+                <span class="subtitulo">Creciente urgencia frente al cambio climático</span>
+                <p>En 2018, el cambio climático adquiría una creciente urgencia política, científica y social. EE. UU. avanzaba en su retiro del Acuerdo de París, el IPCC publicaba su informe sobre 1,5 °C advirtiendo que solo quedaban 12 años para evitar cambios catastróficos y aumentaban las movilizaciones climáticas alrededor del mundo.</p>
+                <p>En este escenario, el climatólogo Ed Hawkins desarrolló las Warming Stripes en mayo de 2018, desde la Universidad de Reading, Reino Unido. Presentadas ese mismo año en el Hay-on-Wye Literary Festival, surgieron como una alternativa a los gráficos científicos tradicionales y el lenguaje técnico.</p>
+
+                <span class="subtitulo">El desafío de comunicar el cambio climático</span>
+                <blockquote class="quote-editorial">
+                    <p>
+                        <i>“[…] the notion of global temperature is too abstract;
+                        it doesn’t mean anything to anybody, as no one experiences
+                        global temperature change directly.”</i>
+                    </p>
+                    <cite>— Cairo, A. (2023). The Art of Insight: How Great Visualization Designers Think. Wiley.</cite>
+                </blockquote>
+
+                <p>Hawkins (2018) buscó resolver la dificultad de comunicar el fenómeno del calentamiento global a un público no especializado, transformando datos climática compleja en una escala cromática simplificada.</p>
+                <p>Las franjas, que transitan de azules a rojos según la temperatura media anual desde 1850, hacen perceptible la evolución del calentamiento sin requerir la interpretación de gráficos o datos numéricos. Su simplicidad permite comprender el fenómeno, fomentar una mayor conciencia colectiva y facilitar la incorporación del público a la discusión sobre la crisis climática.</p>
+                
+                <blockquote class="quote-editorial">
+                    <p><i>“It has to be, to my mind, the simplicity of it. You can take one glance at it and if someone tells you this is the warming climate, that’s all you need to know. It goes from blue to red, so you’ve automatically got the representation of cold to hot. That’s built into the graphic, and it’s striking. The colors change so rapidly toward the end that the graphic tells that story about what’s happening even if you don’t know any of the details. It draws people into the discussion. You show the graphic and they go, “Oh, wow, things are changing!”</i></p>
+                    <cite>— Cairo, A. (2023). The Art of Insight: How Great Visualization Designers Think. Wiley.</cite>
+                </blockquote>
+
+                <span class="subtitulo">Legado</span>
+                <p>Su propuesta como una visualización simple y libre de texto ha permitido adaptar esta forma de representación a otros fenómenos de gran escala. Su lógica cromática facilita una comprensión inmediata e intuitiva, siendo incorporada en ámbitos como el diseño, la moda, la cultura popular y el activismo ambiental.</p>
+                
+                <p><b>Biodiversity y Air Quality Stripes</b></p>
+                <p>Utiliza la misma lógica visual de franjas verticales cronológicas basadas puramente en el color se ha adaptado para crear las <a href="https://findingnature.org.uk/2022/08/10/biodiversity-stripes/">Biodiversity Stripes</a> (Pérdida masiva de especies y ecosistemas) y <a href="https://airqualitystripes.info/">Air Quality Stripes</a> (Evolución de la contaminación del aire).</p>
+                
+                <!-- Galería de dos columnas -->
+                <div class="galeria-dos-columnas">
+                    <figure>
+                        <img src="foto_02.webp" alt="Gráfico rectangular formado por numerosas franjas verticales de distintos anchos. Los colores comienzan con tonos verdes intensos a la izquierda, evolucionan hacia verde lima y amarillo brillante en el centro, y terminan en tonos amarillo pálido, beige y gris hacia la derecha. En la parte inferior aparece una pequeña fuente de datos sobre el Living Planet Index de 2022." />
+                        <figcaption><b>Fig. 2.</b> Miles Richardson, Global Bio Stripes 1970 to 2016, 2022, gráfico, datos de Living Planet Index, Finding Nature.</figcaption>
+                    </figure>
+                    
+                    <figure>
+                        <img src="foto_03.webp" alt="Gráfico descriptivo de barras de color verticales y una línea de tendencia que muestra las concentraciones de contaminación del aire por partículas finas (PM2.5) en Londres, Reino Unido, entre los años 1850 y 2022." />
+                        <figcaption><b>Fig. 3.</b> Air Quality Stripes, "London, United Kingdom: Air pollution (PM2.5) concentrations from 1850 to 2022," Air Quality Stripes</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </main>
+
+        <footer>Viernes 21 de agosto, 2026</footer>
+    </body>
+</html>
