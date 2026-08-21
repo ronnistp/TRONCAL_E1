@@ -124,11 +124,11 @@
               margin-top: 0.5rem;
             }
 
-            /* Sección destacada sutil */
+            /* Sección destacada con borde rojo */
             .destacado-sutil {
               background-color: var(--fondo-suave);
               border: 1px solid var(--borde);
-              border-left: 3px solid var(--gris-medio);
+              border-left: 6px solid var(--rojo); /* Borde cambiado a rojo */
               border-radius: 4px;
               padding: 1.5rem;
               margin: 2rem 0;
@@ -168,8 +168,8 @@
 
             /* Igualar el tamaño exacto de ambas imágenes */
             .galeria-dos-columnas figure img {
-              height: 180px; /* Altura fija para alineación exacta */
-              object-fit: cover; /* Mantiene la proporción cortando lo excedente sin deformar */
+              height: 180px;
+              object-fit: cover;
             }
 
             /* Citas editoriales fluidas */
@@ -224,6 +224,7 @@
 
               .destacado-sutil {
                 padding: 1.25rem 1rem;
+                border-left-width: 4px;
               }
 
               .galeria-dos-columnas {
@@ -232,7 +233,7 @@
               }
 
               .galeria-dos-columnas figure img {
-                height: auto; /* En móviles recupera su altura natural si se apilan */
+                height: auto;
               }
             }
         </style>
@@ -247,13 +248,13 @@
 
         <main class="contenedor">
             <header style="margin: 0px; margin-bottom: 0px;">
-                <h1>Warming Stripes</h1>
-                <h2 style="margin-bottom: 0.7rem;">Simplificación Visual y Cromática<br />del Cambio Climático</h2>
+                <h1 style="margin-bottom: 0.7rem;">Warming Stripes</h1>
+                <h2 style="margin-bottom: 0.9rem;">Simplificación Visual y Cromática<br />del Cambio Climático</h2>
                 <h3>Por <a href="https://github.com/ctalinaaz">Catalina Aceituno</a>, <a href="https://github.com/wiisa-04">Luisa Angulo</a>, <a href="https://github.com/evorakie">Sayen Padilla</a> y <a href="https://github.com/ronnistp">Veronica Soto</a></h3>
             </header>
 
             <article>
-                <p style="font-size: 1rem; line-height: 1.5;">También llamadas <b><i style="font-weight: 600;">Climate Stripes o Rayas de Calor,</i></b> son una visualización de datos. Representan la <b style="font-weight: 600;">evolución de las temperaturas</b> a lo largo del tiempo mediante una <b>sucesión de franjas verticales de color:</b> azules para años relativamente más fríos y rojas para años relativamente más cálidos.
+                <p style="font-size: 1rem; line-height: 1.5; color: rgb(51, 51, 51);">También llamadas <b><i style="font-weight: 600; color: rgb(51, 51, 51);">Climate Stripes o Rayas de Calor,</i></b> son una visualización de datos. Representan la <b style="font-weight: 600; color: rgb(51, 51, 51);">evolución de las temperaturas</b> a lo largo del tiempo mediante una <b style="color: rgb(51, 51, 51);">sucesión de franjas verticales de color:</b> azules para años relativamente más fríos y rojas para años relativamente más cálidos.
                 </p>
 
                 <figure>
@@ -262,41 +263,39 @@
                 </figure>
 
                 <span style="font-size: 18px; font-weight: 900; text-transform: none; margin-bottom: 0.8rem;" class="subtitulo">Creciente Urgencia frente al Cambio Climático</span>
-                <p style="font-size: 1rem; line-height: 1.5;">En 2018, el cambio climático adquiría una <b style="font-weight: 600;">creciente urgencia política, científica y social.</b> EE. UU. avanzaba en su retiro del Acuerdo de París, el IPCC publicaba su informe sobre <b>1,5 °C </b>advirtiendo que solo quedaban 12 años para evitar cambios catastróficos y aumentaban las <b>movilizaciones climáticas</b> alrededor del mundo.</p>
-                <p style="margin-bottom: 3rem; line-height: 1.5;">En este escenario, el climatólogo <b>Ed Hawkins</b> desarrolló las <i><b>Warming Stripes</b></i> en mayo de 2018, desde la Universidad de Reading, Reino Unido. Presentadas ese mismo año en el <b>Hay-on-Wye Literary Festival,</b> surgieron como una alternativa a los gráficos científicos tradicionales y al lenguaje técnico.</p>
+                <p style="font-size: 1rem; line-height: 1.5; color: rgb(51, 51, 51);">En 2018, el cambio climático adquiría una <b style="font-weight: 600; color: rgb(51, 51, 51);">creciente urgencia política, científica y social.</b> EE. UU. avanzaba en su retiro del Acuerdo de París, el IPCC publicaba su informe sobre 1,5 °C advirtiendo que solo quedaban 12 años para evitar cambios catastróficos y aumentaban las <b style="color: rgb(51, 51, 51);">movilizaciones climáticas</b> alrededor del mundo.</p>
+                <p style="margin-bottom: 3rem; line-height: 1.5;">En este escenario, el climatólogo <b style="color: rgb(51, 51, 51);">Ed Hawkins</b> desarrolló las <i><b style="color: rgb(51, 51, 51);">Warming Stripes</b></i> en mayo de 2018, desde la Universidad de Reading, Reino Unido. Presentadas ese mismo año en el <a style="color: rgb(204, 0, 0);" href="https://www.hayfestival.com/hay-on-wye/home">Hay-on-Wye Literary Festival</a>, surgieron como una alternativa a los gráficos científicos tradicionales y al lenguaje técnico.</p>
 
                 <span style="font-size: 18px; font-weight: 900;" class="subtitulo">El Desafío de Comunicar el Cambio Climático</span>
                 <blockquote class="quote-editorial">
                     <p>
-                        <i style="color: rgb(102, 102, 102);">“[…] the notion of global temperature is too abstract;
-                        it doesn’t mean anything to anybody, as no one experiences
-                        global temperature change directly.”</i>
+                        <i style="color: rgb(102, 102, 102); font-family: Helvetica;"><i>«</i>[…] la noción de temperatura global es demasiado abstracta; no significa nada para nadie, ya que nadie experimenta el cambio de temperatura global directamente» </i>
                     </p>
-                    <cite>— Cairo, A. (2023). The Art of Insight: How Great Visualization Designers Think. Wiley.</cite>
+                    <cite style="font-family: Helvetica;">— Hawkins, citado en Cairo, 2023, p. 22, traducción propia.</cite>
                 </blockquote>
 
-                <p>Hawkins (2018) buscó resolver la <b>dificultad de comunicar</b> el fenómeno del <b>calentamiento global</b> a un público no especializado, transformando datos climáticos complejos en una escala cromática simplificada.</p>
-                <p style="line-height: 1.5;">Las franjas, que transitan de tonalidades azules a rojas según la temperatura media anual desde 1850, hacen <b>perceptible</b> la evolución del calentamiento sin requerir la interpretación de gráficos o datos numéricos. Su simplicidad <b>permite comprender el fenómeno, fomentar una mayor conciencia colectiva y facilitar la incorporación del público a la discusión sobre la crisis climática.</b></p>
-                
+                <p>Hawkins (2018) buscó resolver la <b style="color: rgb(51, 51, 51);">dificultad de comunicar</b> el fenómeno del <b style="color: rgb(51, 51, 51);">calentamiento global</b> a un público no especializado, transformando datos climáticos complejos en una escala cromática simplificada.</p>
+                <p style="line-height: 1.5;">Las franjas, que transitan de tonalidades azules a rojas según la temperatura media anual desde 1850, hacen perceptible la <b style="color: rgb(51, 51, 51);">evolución del calentamiento</b> sin requerir la interpretación de gráficos o datos numéricos. Su simplicidad permite<b style="color: rgb(51, 51, 51);"> comprender</b> el fenómeno, <b>fomentar </b>una mayor conciencia colectiva y <b>facilitar</b> la incorporación del público a la discusión sobre la crisis climática.</p>
+
                 <blockquote style="margin-bottom: 3rem;" class="quote-editorial">
-                    <p style="color: rgb(102, 102, 102);"><i>“It has to be, to my mind, the simplicity of it. You can take one glance at it and if someone tells you this is the warming climate, that’s all you need to know. It goes from blue to red, so you’ve automatically got the representation of cold to hot. That’s built into the graphic, and it’s striking. The colors change so rapidly toward the end that the graphic tells that story about what’s happening even if you don’t know any of the details. It draws people into the discussion. You show the graphic and they go, “Oh, wow, things are changing!”</i></p>
-                    <cite>— Cairo, A. (2023). The Art of Insight: How Great Visualization Designers Think. Wiley.</cite>
+                    <p style="color: rgb(102, 102, 102);"><i style="font-family: Helvetica;">«A mi modo de ver, tiene que ser la simplicidad de la imagen. Puedes darle una sola mirada y, si alguien te dice que esto es el calentamiento del clima, eso es todo lo que necesitas saber. Va del azul al rojo, por lo que automáticamente tienes la representación del frío al calor. Eso está integrado en el gráfico y es impactante. Los colores cambian tan rápidamente hacia el final que el gráfico cuenta esa historia sobre lo que está sucediendo, incluso si no conoces ninguno de los detalles. Atrae a la gente a la discusión. Muestras el gráfico y dicen: "¡Oh, vaya, las cosas están cambiando!"».&nbsp;</i></p>
+                    <cite style="font-family: Helvetica;">— Cairo, A. (2023). The Art of Insight: How Great Visualization Designers Think. Wiley.</cite>
                 </blockquote>
 
                 <span style="font-size: 18px; font-weight: 900; margin-bottom: 0.8rem;" class="subtitulo">Alcance e Influencia Contemporánea</span>
-                <p style="line-height: 1.5;">Su propuesta, como una visualización simple y libre de texto, ha permitido adaptar esta forma de <b style="line-height: 1.5; word-spacing: 3px;">representación a otros fenómenos de gran escala</b>. Su lógica cromática facilita una <b>comprensión inmediata e intuitiva </b>y se ha incorporado en ámbitos como el <b>diseño, la moda, la cultura popular y el activismo ambiental.</b></p>
+                <p style="line-height: 1.5; color: rgb(51, 51, 51);">Su propuesta, como una visualización simple y libre de texto, ha permitido adaptar esta forma de representación a otros fenómenos de gran escala. Su lógica cromática facilita una <b style="color: rgb(51, 51, 51);">comprensión inmediata e intuitiva </b>y se ha incorporado en ámbitos como el <b style="color: rgb(51, 51, 51);">diseño, la moda, la cultura popular y el activismo ambiental.</b></p>
 
                 <!-- Bloque destacado sutil para las derivaciones visuales -->
                 <section style="margin-top: 1.5rem; border-radius: 0px;" class="destacado-sutil">
-                    <h4 style="font-size: 1rem; color: #666666;">Biodiversity y Air Quality Stripes</h4>
+                    <h4 style="font-size: 1rem; color: #333333;">Biodiversity y Air Quality Stripes</h4>
                     <p style="line-height: 1.5;">Utilizando la misma lógica visual de franjas verticales cronológicas basadas puramente en el color, este modelo se ha adaptado para crear las <a href="https://findingnature.org.uk/2022/08/10/biodiversity-stripes/">Biodiversity Stripes</a> (pérdida masiva de especies y ecosistemas) y las <a href="https://airqualitystripes.info/">Air Quality Stripes</a> (evolución de la contaminación del aire).</p>
-                    
+
                     <div class="galeria-dos-columnas">
                         <figure>
                             <img src="foto_02.webp" alt="Gráfico rectangular formado por numerosas franjas verticales de distintos anchos. Los colores comienzan con tonos verdes intensos a la izquierda, evolucionan hacia verde lima y amarillo brillante en el centro, y terminan en tonos amarillo pálido, beige y gris hacia la derecha. En la parte inferior aparece una pequeña fuente de datos sobre el Living Planet Index de 2022." />
                             <figcaption><b>Fig. 2.</b> Miles Richardson, Global Bio Stripes 1970 to 2016, 2022, gráfico, datos de Living Planet Index, Finding Nature.</figcaption>
                         </figure>
-                        
+
                         <figure>
                             <img src="foto_03.webp" alt="Gráfico descriptivo de barras de color verticales y una línea de tendencia que muestra las concentraciones de contaminación del aire por partículas finas (PM2.5) en Londres, Reino Unido, entre los años 1850 y 2022." />
                             <figcaption><b>Fig. 3.</b>&nbsp;"London, United Kingdom: Air pollution (PM2.5) concentrations from 1850 to 2022," Air Quality Stripes.</figcaption>
