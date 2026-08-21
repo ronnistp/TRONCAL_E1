@@ -18,6 +18,7 @@
               --gris-medio: #666;
               --gris-claro: #999;
               --borde: #ddd;
+              --fondo-suave: #fcfcfc;
             }
 
             body {
@@ -121,16 +122,52 @@
               margin-top: 0.5rem;
             }
 
+            /* Sección destacada sutil */
+            .destacado-sutil {
+              background-color: var(--fondo-suave);
+              border: 1px solid var(--borde);
+              border-left: 3px solid var(--gris-medio);
+              border-radius: 4px;
+              padding: 1.5rem;
+              margin: 2rem 0;
+            }
+
+            .destacado-sutil h4 {
+              font-size: 1.05rem;
+              font-weight: 700;
+              color: var(--gris-oscuro);
+              margin-bottom: 0.5rem;
+            }
+
+            .destacado-sutil p {
+              margin-bottom: 1rem;
+              font-size: 0.95rem;
+            }
+
+            .destacado-sutil a {
+              color: var(--rojo);
+              text-decoration: underline;
+              text-underline-offset: 2px;
+            }
+
             /* Contenedor en cuadrícula para las dos imágenes finales */
             .galeria-dos-columnas {
               display: grid;
               grid-template-columns: 1fr 1fr;
               gap: 1.5rem;
-              margin: 2rem 0;
+              margin-top: 1rem;
             }
 
             .galeria-dos-columnas figure {
-              margin: 0; /* Anulamos el margen individual para evitar desalineaciones */
+              margin: 0;
+              display: flex;
+              flex-direction: column;
+            }
+
+            /* Igualar el tamaño exacto de ambas imágenes */
+            .galeria-dos-columnas figure img {
+              height: 180px; /* Altura fija para alineación exacta */
+              object-fit: cover; /* Mantiene la proporción cortando lo excedente sin deformar */
             }
 
             /* Citas editoriales fluidas */
@@ -183,10 +220,17 @@
                 border-left-width: 4px;
               }
 
-              /* Cambia a una sola columna en móviles para que no se aprieten */
+              .destacado-sutil {
+                padding: 1.25rem 1rem;
+              }
+
               .galeria-dos-columnas {
                 grid-template-columns: 1fr;
-                gap: 2rem;
+                gap: 1.5rem;
+              }
+
+              .galeria-dos-columnas figure img {
+                height: auto; /* En móviles recupera su altura natural si se apilan */
               }
             }
         </style>
@@ -239,22 +283,24 @@
 
                 <span class="subtitulo">Legado</span>
                 <p>Su propuesta como una visualización simple y libre de texto ha permitido adaptar esta forma de representación a otros fenómenos de gran escala. Su lógica cromática facilita una comprensión inmediata e intuitiva, siendo incorporada en ámbitos como el diseño, la moda, la cultura popular y el activismo ambiental.</p>
-                
-                <p><b>Biodiversity y Air Quality Stripes</b></p>
-                <p>Utiliza la misma lógica visual de franjas verticales cronológicas basadas puramente en el color se ha adaptado para crear las <a href="https://findingnature.org.uk/2022/08/10/biodiversity-stripes/">Biodiversity Stripes</a> (Pérdida masiva de especies y ecosistemas) y <a href="https://airqualitystripes.info/">Air Quality Stripes</a> (Evolución de la contaminación del aire).</p>
-                
-                <!-- Galería de dos columnas -->
-                <div class="galeria-dos-columnas">
-                    <figure>
-                        <img src="foto_02.webp" alt="Gráfico rectangular formado por numerosas franjas verticales de distintos anchos. Los colores comienzan con tonos verdes intensos a la izquierda, evolucionan hacia verde lima y amarillo brillante en el centro, y terminan en tonos amarillo pálido, beige y gris hacia la derecha. En la parte inferior aparece una pequeña fuente de datos sobre el Living Planet Index de 2022." />
-                        <figcaption><b>Fig. 2.</b> Miles Richardson, Global Bio Stripes 1970 to 2016, 2022, gráfico, datos de Living Planet Index, Finding Nature.</figcaption>
-                    </figure>
+
+                <!-- Bloque destacado sutil para las derivaciones visuales -->
+                <section class="destacado-sutil">
+                    <h4>Biodiversity y Air Quality Stripes</h4>
+                    <p>Utilizando la misma lógica visual de franjas verticales cronológicas basadas puramente en el color, este modelo se ha adaptado para crear las <a href="https://findingnature.org.uk/2022/08/10/biodiversity-stripes/">Biodiversity Stripes</a> (pérdida masiva de especies y ecosistemas) y las <a href="https://airqualitystripes.info/">Air Quality Stripes</a> (evolución de la contaminación del aire).</p>
                     
-                    <figure>
-                        <img src="foto_03.webp" alt="Gráfico descriptivo de barras de color verticales y una línea de tendencia que muestra las concentraciones de contaminación del aire por partículas finas (PM2.5) en Londres, Reino Unido, entre los años 1850 y 2022." />
-                        <figcaption><b>Fig. 3.</b> Air Quality Stripes, "London, United Kingdom: Air pollution (PM2.5) concentrations from 1850 to 2022," Air Quality Stripes</figcaption>
-                    </figure>
-                </div>
+                    <div class="galeria-dos-columnas">
+                        <figure>
+                            <img src="foto_02.webp" alt="Gráfico rectangular formado por numerosas franjas verticales de distintos anchos. Los colores comienzan con tonos verdes intensos a la izquierda, evolucionan hacia verde lima y amarillo brillante en el centro, y terminan en tonos amarillo pálido, beige y gris hacia la derecha. En la parte inferior aparece una pequeña fuente de datos sobre el Living Planet Index de 2022." />
+                            <figcaption><b>Fig. 2.</b> Miles Richardson, Global Bio Stripes 1970 to 2016, 2022, gráfico, datos de Living Planet Index, Finding Nature.</figcaption>
+                        </figure>
+                        
+                        <figure>
+                            <img src="foto_03.webp" alt="Gráfico descriptivo de barras de color verticales y una línea de tendencia que muestra las concentraciones de contaminación del aire por partículas finas (PM2.5) en Londres, Reino Unido, entre los años 1850 y 2022." />
+                            <figcaption><b>Fig. 3.</b> Air Quality Stripes, "London, United Kingdom: Air pollution (PM2.5) concentrations from 1850 to 2022," Air Quality Stripes</figcaption>
+                        </figure>
+                    </div>
+                </section>
             </article>
         </main>
 
